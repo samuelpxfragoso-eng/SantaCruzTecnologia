@@ -577,15 +577,15 @@ export default function App() {
             {/* Left metadata */}
             <div className="space-y-2 text-center md:text-left">
               <div className="flex items-center gap-3.5 justify-center md:justify-start">
-                <div className="relative w-11 h-11 rounded-xl overflow-hidden bg-slate-950/90 flex items-center justify-center p-1 border border-blue-500/35 shadow-lg animate-logo-aura">
+                <div className="relative w-11 h-11 rounded-full overflow-hidden bg-slate-950/90 flex items-center justify-center p-1 border border-blue-500/35 shadow-lg animate-logo-aura">
                   <img 
                     src="https://res.cloudinary.com/dd5y5e0q7/image/upload/v1779931956/WhatsApp_Image_2026-05-27_at_10.30.55_PM_fx7rxo.jpg" 
                     alt="Santa Cruz Logo" 
-                    className="w-full h-full object-contain relative z-10"
+                    className="w-full h-full object-cover rounded-full relative z-10"
                     referrerPolicy="no-referrer"
                   />
                   {/* Elegant metallic glass reflection sweep effect */}
-                  <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-transparent via-white/35 to-transparent animate-logo-sweep pointer-events-none z-20" />
+                  <div className="absolute top-0 left-0 w-full h-full bg-gradient-to-r from-transparent via-white/35 to-transparent animate-logo-sweep pointer-events-none z-20 rounded-full" />
                 </div>
                 <span className="font-extrabold text-white tracking-widest font-display text-sm">
                   SANTA CRUZ TECNOLOGIA
