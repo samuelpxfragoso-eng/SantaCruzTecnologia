@@ -1,0 +1,6 @@
+{
+  "name": "Santa Cruz Tecnologia",
+  "description": "Soluções corporativas de ERP inteligentes com foco no Sistema Águia para gestão e distribuição de revendas de GLP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
